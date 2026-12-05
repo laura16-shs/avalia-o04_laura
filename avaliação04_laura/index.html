@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lumière Beauty | Maquiagem & Alta Cosmética</title>
+  <!-- Importação de fontes do Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <!-- Arquivo de estilos externo -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ================= HEADER E NAVEGAÇÃO ================= -->
+  <header class="site-header">
+    <div class="container header-container">
+      <a href="#inicio" class="logo">Lumière<span>Beauty</span></a>
+
+      <!-- Menu Hambúrguer em CSS puro para dispositivos móveis -->
+      <input type="checkbox" id="menu-toggle" class="menu-toggle">
+      <label for="menu-toggle" class="menu-icon" aria-label="Abrir menu">&#9776;</label>
+
+      <nav class="main-nav">
+        <ul>
+          <li><a href="#inicio">Início</a></li>
+          <li><a href="#produtos">Coleção</a></li>
+          <li><a href="#diferenciais">Sobre Nós</a></li>
+          <li><a href="#contato">Consultoria & Contato</a></li>
+        </ul>
+      </nav>
+
+      <!-- Botão para abrir o Modal do Carrinho -->
+      <a href="#modal-carrinho" class="btn-cart" aria-label="Abrir sacola de compras">
+        Sacola (<span id="cart-count">0</span>)
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= HERO SECTION ================= -->
+    <section id="inicio" class="hero">
+      <div class="hero-overlay">
+        <div class="container hero-content">
+          <span class="badge-horario">Atendimento: Segunda a Sábado, das 09h às 20h</span>
+          <h1>Realce sua beleza natural com sofisticação</h1>
+          <p>Fórmulas veganas, alta pigmentação e acabamento luminoso pensados para todos os tons de pele.</p>
+          <p class="hero-location">&#128205; Brasília - DF | Entrega expressa para todo o Brasil</p>
+          <div class="hero-actions">
+            <a href="#produtos" class="btn-primary">Explorar Catálogo</a>
+            <a href="#contato" class="btn-outline">Agendar Consultoria</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SEÇÃO DE PRODUTOS ================= -->
+    <section id="produtos" class="products-section">
+      <div class="container">
+        <header class="section-header">
+          <h2>Conheça Nossa Coleção</h2>
+          <p>Produtos dermatologicamente testados, livres de crueldade animal e com ativos hidratantes.</p>
+        </header>
+
+        <!-- Categoria 1: Pele -->
+        <h3 class="category-title">Pele & Acabamento</h3>
+        <div class="products-grid">
+          <article class="product-card">
+            <figure class="product-img">
+              <img src="https://images.unsplash.com/photo-1631730486572-226d1f595b68?auto=format&fit=crop&w=600&q=80" alt="Base Líquida Velvet Glow">
+            </figure>
+            <div class="product-info">
+              <h4>Base Líquida Velvet Glow</h4>
+              <p>Cobertura média construível com ácido hialurônico e efeito segunda pele.</p>
+              <span class="price">R$ 89,90</span>
+              <button type="button" class="btn-add" onclick="adicionarAoCarrinho('Base Líquida Velvet Glow', 89.90)">
+                Adicionar à sacola
+              </button>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <figure class="product-img">
+              <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=600&q=80" alt="Blush Cremoso Rose Silk">
+            </figure>
+            <div class="product-info">
+              <h4>Blush Cremoso Rose Silk</h4>
+              <p>Textura aveludada que desliza facilmente, garantindo aspecto saudável o dia todo.</p>
+              <span class="price">R$ 64,90</span>
+              <button type="button" class="btn-add" onclick="adicionarAoCarrinho('Blush Cremoso Rose Silk', 64.90)">
+                Adicionar à sacola
+              </button>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <figure class="product-img">
+              <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=600&q=80" alt="Iluminador Compacto Champagne">
+            </figure>
+            <div class="product-info">
+              <h4>Iluminador Compacto Champagne</h4>
+              <p>Micropartículas de brilho fino que refletem a luz sem marcar poros.</p>
+              <span class="price">R$ 72,00</span>
+              <button type="button" class="btn-add" onclick="adicionarAoCarrinho('Iluminador Compacto Champagne', 72.00)">
+                Adicionar à sacola
+              </button>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <figure class="product-img">
+              <img src="https://images.unsplash.com/photo-1617897903246-719242758050?auto=format&fit=crop&w=600&q=80" alt="Corretivo Líquido Soft Focus">
+            </figure>
+            <div class="product-info">
+              <h4>Corretivo Líquido Soft Focus</h4>
+              <p>Alta duração, não craquela e suaviza olheiras instantaneamente.</p>
+              <span class="price">R$ 54,90</span>
+              <button type="button" class="btn-add" onclick="adicionarAoCarrinho('Corretivo Líquido Soft Focus', 54.90)">
+                Adicionar à sacola
+              </button>
+            </div>
+          </article>
+        </div>
+
+        <!-- Categoria 2: Lábios & Olhos -->
+        <h3 class="category-title">Lábios & Olhos</h3>
+        <div class="products-grid">
+          <article class="product-card">
+            <figure class="product-img">
+              <img src="https://images.unsplash.com/photo-1586495777744-4413f21062fa?auto=format&fit=crop&w=600&q=80" alt="Batom Matte Terracota">
+            </figure>
+            <div class="product-info">
+              <h4>Batom Matte Terracota</h4>
+              <p>Cor intensa na primeira passada com manteiga de karité para conforto extremo.</p>
+              <span class="price">R$ 49,90</span>
+              <button type="button" class="btn-add" onclick="adicionarAoCarrinho('Batom Matte Terracota', 49.90)">
+                Adicionar à sacola
+              </button>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <figure class="product-img">
+              <img src="https://images.unsplash.com/photo-1631214524020-7e18db9a8f92?auto=format&fit=crop&w=600&q=80" alt="Paleta de Sombras Sunset Nude">
+            </figure>
+            <div class="product-info">
+              <h4>Paleta de Sombras Sunset Nude</h4>
+              <p>9 tons entre opacos e cintilantes altamente pigmentados e fáceis de esfumar.</p>
+              <span class="price">R$ 119,90</span>
+              <button type="button" class="btn-add" onclick="adicionarAoCarrinho('Paleta de Sombras Sunset Nude', 119.90)">
+                Adicionar à sacola
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= DIFERENCIAIS ================= -->
+    <section id="diferenciais" class="features-section">
+      <div class="container features-grid">
+        <article class="feature-item">
+          <h3>100% Cruelty-Free</h3>
+          <p>Nenhum produto ou ingrediente é testado em animais em qualquer etapa de produção.</p>
+        </article>
+        <article class="feature-item">
+          <h3>Skincare + Make</h3>
+          <p>Ativos como vitamina E e esqualano vegetal que tratam a pele enquanto maquiam.</p>
+        </article>
+        <article class="feature-item">
+          <h3>Troca Garantida</h3>
+          <p>Não acertou o subtom da base? Realizamos a troca gratuita em até 30 dias.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ================= FORMULÁRIO DE CONTATO ================= -->
+    <section id="contato" class="contact-section">
+      <div class="container contact-wrapper">
+        <div class="contact-text">
+          <h2>Consultoria de Tom & Contato</h2>
+          <p>Em dúvida sobre qual base ou paleta combina melhor com o seu subtom de pele? Preencha o formulário e nossa equipe de maquiadores entrará em contato.</p>
+          <ul class="contact-details">
+            <li><strong>E-mail:</strong> atendimento@lumierebeauty.com.br</li>
+            <li><strong>WhatsApp:</strong> (61) 99999-0000</li>
+            <li><strong>Loja Física:</strong> Asa Sul, Brasília - DF</li>
+          </ul>
+        </div>
+
+        <form class="contact-form" action="#" method="post" onsubmit="enviarFormulario(event)">
+          <div class="form-group">
+            <label for="nome">Nome completo</label>
+            <input type="text" id="nome" name="nome" placeholder="Ex: Mariana Silva" required>
+          </div>
+
+          <div class="form-group">
+            <label for="email">E-mail</label>
+            <input type="email" id="email" name="email" placeholder="seuemail@exemplo.com" required>
+          </div>
+
+          <div class="form-group">
+            <label for="interesse">Assunto principal</label>
+            <select id="interesse" name="interesse">
+              <option value="consultoria">Descobrir meu tom de base</option>
+              <option value="pedido">Dúvidas sobre pedidos</option>
+              <option value="revenda">Quero ser revendedora</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="mensagem">Mensagem</label>
+            <textarea id="mensagem" name="mensagem" rows="4" placeholder="Conte-nos sobre o seu tipo de pele ou dúvida..." required></textarea>
+          </div>
+
+          <button type="submit" class="btn-primary full-width">Enviar Mensagem</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <p>&copy; 2026 Lumière Beauty Cosméticos. Todos os direitos reservados.</p>
+      <p>Projeto desenvolvido para a Atividade Avaliativa - 4ª Unidade.</p>
+    </div>
+  </footer>
+
+  <!-- ================= MODAL INTERATIVO DO CARRINHO ================= -->
+  <div id="modal-carrinho" class="modal">
+    <div class="modal-content">
+      <header class="modal-header">
+        <h3>Sua Sacola de Compras</h3>
+        <a href="#produtos" class="close-modal" aria-label="Fechar sacola">&times;</a>
+      </header>
+      <div class="modal-body">
+        <ul id="cart-items-list" class="cart-list">
+          <li class="empty-msg">Sua sacola está vazia no momento.</li>
+        </ul>
+        <div class="cart-total">
+          <span>Total estimado:</span>
+          <strong id="cart-total-value">R$ 0,00</strong>
+        </div>
+      </div>
+      <footer class="modal-footer">
+        <a href="#produtos" class="btn-outline-dark">Continuar Comprando</a>
+        <button type="button" class="btn-primary" onclick="finalizarPedido()">Finalizar Pedido</button>
+      </footer>
+    </div>
+  </div>
+
+  <!-- Script simples para interatividade da sacola e feedback do formulário -->
+  <script>
+    let sacola = [];
+
+    function adicionarAoCarrinho(nome, preco) {
+      sacola.push({ nome, preco });
+      atualizarSacola();
+      alert(`"${nome}" foi adicionado à sua sacola!`);
+    }
+
+    function atualizarSacola() {
+      const lista = document.getElementById('cart-items-list');
+      const contador = document.getElementById('cart-count');
+      const totalEl = document.getElementById('cart-total-value');
+
+      contador.textContent = sacola.length;
+      lista.innerHTML = '';
+
+      if (sacola.length === 0) {
+        lista.innerHTML = '<li class="empty-msg">Sua sacola está vazia no momento.</li>';
+        totalEl.textContent = 'R$ 0,00';
+        return;
+      }
+
+      let soma = 0;
+      sacola.forEach((item, index) => {
+        soma += item.preco;
+        const li = document.createElement('li');
+        li.className = 'cart-item';
+        li.innerHTML = `
+          <span>${item.nome}</span>
+          <span>R$ ${item.preco.toFixed(2).replace('.', ',')} 
+            <button type="button" class="remove-item" onclick="removerItem(${index})">Remover</button>
+          </span>
+        `;
+        lista.appendChild(li);
+      });
+
+      totalEl.textContent = `R$ ${soma.toFixed(2).replace('.', ',')}`;
+    }
+
+    function removerItem(index) {
+      sacola.splice(index, 1);
+      atualizarSacola();
+    }
+
+    function finalizarPedido() {
+      if (sacola.length === 0) {
+        alert('Adicione pelo menos um produto antes de finalizar.');
+        return;
+      }
+      alert('Pedido realizado com sucesso! Em breve enviaremos os detalhes por e-mail.');
+      sacola = [];
+      atualizarSacola();
+      window.location.hash = '#produtos';
+    }
+
+    function enviarFormulario(event) {
+      event.preventDefault();
+      alert('Mensagem enviada com sucesso! Nossa equipe responderá em breve.');
+      event.target.reset();
+    }
+  </script>
+
+</body>
+</html>
